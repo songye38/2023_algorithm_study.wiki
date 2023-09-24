@@ -1,1 +1,2 @@
-Welcome to the 2023_algorithm_study wiki!
+# Season 1 - Do it! 알고리즘 코딩 테스트 : 파이썬 편
+# Season 2 - 취업과 이직을 위한 프로그래머스 코딩 테스트 문제 풀이 전략 : 파이썬 편
